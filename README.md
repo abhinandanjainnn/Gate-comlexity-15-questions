@@ -1,2 +1,2 @@
-# Gate-comlexity-30-questions
+# Gate-comlexity-15-questions
 previous year questions 
